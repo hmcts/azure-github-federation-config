@@ -361,6 +361,8 @@
     - 'repo:hmcts/et-ccd-callbacks:pull_request'
     - 'repo:hmcts/pcs-api:ref:refs/heads/master'
     - 'repo:hmcts/pcs-api:pull_request'
+    - 'repo:hmcts/civil-service:ref:refs/heads/master'
+    - 'repo:hmcts/civil-service:pull_request'
   permissions:
     - role_definition_name: 'AcrPull'
       scopes:
