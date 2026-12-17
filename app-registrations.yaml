@@ -674,7 +674,7 @@
         - /subscriptions/1c4f0704-a29e-403d-b719-b90c34ef14c9/resourceGroups/mgmt-state-store-nonprod/providers/Microsoft.Storage/storageAccounts/mgmtstatestorenonprod/blobServices/default/containers/mgmtstatestorecontaineraat
 - name: copilot-impact-collectors-deploy
   subjects:
-    - 'repo:hmcts/copilot-impact-dashboard:ref:refs/heads/master'
+    - 'repo:hmcts@22817111/copilot-impact-dashboard@1438699356:ref:refs/heads/master'
   permissions:
     - role_definition_name: 'Contributor'
       scopes:
